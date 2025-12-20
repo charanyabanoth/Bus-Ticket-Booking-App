@@ -41,11 +41,7 @@
     background-color: #fde0aa; /* Change this to your desired color */
   }
       </style>
-<<<<<<< HEAD
-    <title>SnapSeats</title>
-=======
     <title>Document</title>
->>>>>>> f9cc5f809a1e81f526608b318e85767bf8c1458d
 </head>
 <body>
     <nav class="navbar bg-body-tertiary fixed-top py-3">
@@ -57,15 +53,8 @@
             <input class="form-control me-4" type="search" placeholder="Search" aria-label="Search" >
             <button class="btn btn-outline-success" type="submit">Search</button>
           </form> -->
-<<<<<<< HEAD
-          <form action="/logout" method="post">
-            <button class="btn btn-outline-success">LogOut</button>
-         
-          </form>
-=======
           <button class="btn btn-outline-success">LogOut</button>
           
->>>>>>> f9cc5f809a1e81f526608b318e85767bf8c1458d
           <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
             <div class="offcanvas-header">
               <h5 class="offcanvas-title" id="offcanvasNavbarLabel">User</h5>
@@ -105,25 +94,6 @@
     </div>
     <div class="container d-flex justify-content-center" >
         <div style="border: 1px solid #000;border-radius: 10px;box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.1);">
-<<<<<<< HEAD
-           
-          <div class="bus" style="display: inline-block;">
-                <div class="column">
-                  <% for (let i = 1; i <= 10; i++) { %>
-                    <% if (seats.find(obj => obj.seat_no === i.toString())) { %>
-                      <div class="seat" style="background-color: rgb(255, 81, 0);"><%= i %></div>
-                  <% } else { %>
-                      <div class="seat" id="seat<%= i %>" onclick="toggleSeat(<%= i %>)"><%= i %></div>
-                  <% } %>
-                  <% } %>
-                </div>
-          </div>
-
-          <div class="bus" style="display: inline-block;">
-            <div class="column">
-                <% for (let i = 11; i <= 20; i++) { %>
-                  <% if (seats.find(obj => obj.seat_no === i.toString())) { %>
-=======
             <div class="bus" style="display: inline-block;">
                 <div class="column">
                   <% for (let i = 1; i <= 10; i++) { %>
@@ -136,28 +106,12 @@
             <div class="column">
                 <% for (let i = 11; i <= 20; i++) { %>
                     <% if (i % 2 === 0) { %>
->>>>>>> f9cc5f809a1e81f526608b318e85767bf8c1458d
                         <div class="seat" style="background-color: rgb(255, 81, 0);"><%= i %></div>
                     <% } else { %>
                         <div class="seat" id="seat<%= i %>" onclick="toggleSeat(<%= i %>)"><%= i %></div>
                     <% } %>
                 <% } %>
             </div>
-<<<<<<< HEAD
-          </div>
-        
-            
-          
-         <div class="bus" style="display: inline-block;">
-            <div class="column">
-                <% for (let i = 21; i <= 30; i++) { %>
-                  <% if (seats.find(obj => obj.seat_no === i.toString())) { %>
-                    <div class="seat" style="background-color: rgb(255, 81, 0);"><%= i %></div>
-                <% } else { %>
-                    <div class="seat" id="seat<%= i %>" onclick="toggleSeat(<%= i %>)"><%= i %></div>
-                <% } %>
-                <% } %>
-=======
         </div>
         
             
@@ -167,148 +121,47 @@
                 <% for (let i = 21; i <= 30; i++) { %>
                     <div class="seat" id="seat<%= i %>" onclick="toggleSeat(<%= i %>)"><%= i %></div>
                 <% } %>
->>>>>>> f9cc5f809a1e81f526608b318e85767bf8c1458d
             </div>
         </div>
 
         <div class="bus" style="display: inline-block;">
             <div class="column">
                 <% for (let i = 31; i <= 40; i++) { %>
-<<<<<<< HEAD
-                  <% if (seats.find(obj => obj.seat_no === i.toString())) { %>
-                    <div class="seat" style="background-color: rgb(255, 81, 0);"><%= i %></div>
-                <% } else { %>
                     <div class="seat" id="seat<%= i %>" onclick="toggleSeat(<%= i %>)"><%= i %></div>
                 <% } %>
-                <% } %>
-=======
-                    <div class="seat" id="seat<%= i %>" onclick="toggleSeat(<%= i %>)"><%= i %></div>
-                <% } %>
->>>>>>> f9cc5f809a1e81f526608b318e85767bf8c1458d
             </div>
         </div>
         </div>
     </div>
 
     <div class="container text-center my-5">
-<<<<<<< HEAD
-        <button type="button" class="btn btn-outline-success btn-lg" data-bs-toggle="modal" 
-        data-bs-target="#staticBackdrop" onclick="book_ticket()" > Book Ticket</button>
-    </div>
-
-
-
-    <div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
-        <div class="modal-dialog modal-dialog-centered">
-            <div class="modal-content" id="modalContent">
-            <div class="modal-header">
-                <h5 class="modal-title" id="staticBackdropLabel">Passenger Ticket</h5>
-                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-            </div>
-            <div class="modal-body">
-                <div style="font-family: 'Courier New', Courier, monospace;margin-bottom: 1%;">
-                    Passenger Details:
-                </div>
-                <div class="row" style="font-family: 'Courier New', Courier, monospace;">
-                    <div class="col-12">Name : <%=details[0].name%></div>
-                    <div class="col-12">Contact : <%=details[0].contact%></div>
-                    <div class="col-12">Email :<%=details[0].email%> </div>
-
-                </div>
-                <div class="container my-2"style="border: 0.5px solid rgb(202, 202, 202);"></div>
-                <div style="font-family: 'Courier New', Courier, monospace;margin-bottom: 1%;">
-                    Journey Details:
-                </div>
-                <div class="row" style="font-family: 'Courier New', Courier, monospace;">
-                    <div class="col-12">Source : <%=details[0].src%></div>
-                    <div class="col-12">Destination : <%=details[0].dest%></div>
-                    <div class="col-12">Fare per person: <%=details[0].fare%></div>
-                    <div class="col-12">Journey Time (Estimated) : <%=details[0].journey_time%></div>
-                   
-                </div>
-
-                <div class="container my-2"style="border: 0.5px solid rgb(202, 202, 202);"></div>
-                <div>
-                    <h4 class=" h4 text-center" style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;margin-top: 0.5%;">HAPPY JOURNEY</h4>
-                </div>
-            
-            </div>
-            <div class="modal-footer">
-                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
-                <button type="button" class="btn btn-primary" onclick="downloadPDF()">Download</button>
-            </div>
-            </div>
-        </div>
-    </div>
-
-      
-=======
         <button type="button" class="btn btn-outline-success btn-lg"> Book Ticket</button>
     </div>
 
     
->>>>>>> f9cc5f809a1e81f526608b318e85767bf8c1458d
     <script>
         console.log("Script is running...");
 
         const selectedSeats = [];
 
         function toggleSeat(seatNumber) {
-        const seat = document.getElementById(`seat${seatNumber}`);
+            const seat = document.getElementById(`seat${seatNumber}`);
 
-        if (selectedSeats.includes(seatNumber)) {
-            // Deselect the seat
-            const index = selectedSeats.indexOf(seatNumber);
-            selectedSeats.splice(index, 1);
-            seat.classList.remove('selected');
-        } else {
-            // Select the seat
-            selectedSeats.push(seatNumber);
-            seat.classList.add('selected');
-        }
+            if (selectedSeats.includes(seatNumber)) {
+                // Deselect the seat
+                const index = selectedSeats.indexOf(seatNumber);
+                selectedSeats.splice(index, 1);
+                seat.classList.remove('selected');
+            } else {
+                // Select the seat
+                selectedSeats.push(seatNumber);
+                seat.classList.add('selected');
+            }
 
-        // Log the selected seats (you can replace this with any other action)
-        console.log("Selected Seats:", selectedSeats);
-        }
-<<<<<<< HEAD
-    function book_ticket(){
-      
-      fetch('/book-ticket', {
-      
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-      },
-      body: JSON.stringify({ array: selectedSeats }),
-    })
-    // .then(response => response.json())
-    // .then(data => {
-    //   console.log('Response from server:', data);
-    // })
-    // .catch(error => {
-    //   console.error('Error:', error);
-    // });
-
-
-       }
-      
-        function downloadPDF() {
-            const element = document.getElementById('modalContent');
-
-            html2pdf(element, {
-            margin: 10,
-            filename: 'Passenger_Ticket.pdf',
-            image: { type: 'jpeg', quality: 0.98 },
-            html2canvas: { scale: 2 },
-            jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' }
-            });
-        }
-      </script>
-      <script src="https://rawgit.com/eKoopmans/html2pdf/master/dist/html2pdf.bundle.js"></script>
-=======
-
-      </script>
->>>>>>> f9cc5f809a1e81f526608b318e85767bf8c1458d
+            // Log the selected seats (you can replace this with any other action)
+            console.log("Selected Seats:", selectedSeats);
+        } // Ensure this closing brace is present
+</script>
       <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
       <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js" integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+" crossorigin="anonymous"></script>
 
